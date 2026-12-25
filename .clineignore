@@ -1,0 +1,9 @@
+Library/
+Temp/
+Obj/
+Logs/
+Builds/
+*.meta
+*.asset
+*.prefab
+*.unity
