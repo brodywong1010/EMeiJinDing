@@ -726,6 +726,7 @@ GameObject:
   - component: {fileID: 1303547712}
   - component: {fileID: 1303547711}
   - component: {fileID: 1303547710}
+  - component: {fileID: 1303547715}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -851,6 +852,24 @@ Transform:
   - {fileID: 336673127}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1303547715
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1303547709}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 760c8ef5999db8b47935cab6af784afc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EMeiJinDing.Player.PlayerMotor
+  groundMask:
+    serializedVersion: 2
+    m_Bits: 8
+  worldCamera: {fileID: 1761362367}
+  maxRayDistance: 200
+  navMeshSampleRadius: 1
 --- !u!1 &1387865834
 GameObject:
   m_ObjectHideFlags: 0
@@ -1214,6 +1233,7 @@ GameObject:
   - component: {fileID: 1761362367}
   - component: {fileID: 1761362366}
   - component: {fileID: 1761362365}
+  - component: {fileID: 1761362369}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -1332,13 +1352,31 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1761362364}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 1, z: -10}
+  m_LocalRotation: {x: 0.35355338, y: 0.35355338, z: -0.1464466, w: 0.8535535}
+  m_LocalPosition: {x: 0, y: 14, z: -12}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 45, y: 45, z: 0}
+--- !u!114 &1761362369
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1761362364}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4990bfbe34409227d9c78516f4a88af4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EMeiJinDing.Player.IsometricCameraFollow
+  target: {fileID: 1303547714}
+  offset: {x: 0, y: 10, z: -10}
+  followSpeed: 5
+  fixedDistance: 14.142
+  lookAtTarget: 1
+  rotationAngle: 45
 --- !u!1 &2020029474
 GameObject:
   m_ObjectHideFlags: 0
