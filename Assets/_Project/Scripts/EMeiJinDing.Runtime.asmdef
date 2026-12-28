@@ -1,0 +1,9 @@
+{
+  "name": "EMeiJinDing.Runtime",
+  "rootNamespace": "EMeiJinDing",
+  "references": [],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "autoReferenced": true
+}
