@@ -1,0 +1,9 @@
+{
+    "name": "EMeiJinDing.Runtime",
+    "rootNamespace": "EMeiJinDing",
+    "references": [
+        "Unity.InputSystem",
+        "UnityEngine.UI"
+    ],
+    "autoReferenced": true
+}

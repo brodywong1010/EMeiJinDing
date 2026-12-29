@@ -11,11 +11,15 @@
   <Project Path="Unity.AI.Navigation.Updater.csproj" />
   <Project Path="Unity.Settings.Editor.csproj" />
   <Project Path="Unity.PlasticSCM.Editor.Assistant.csproj" />
-  <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="EMeiJinDing.Runtime.csproj" />
   <Project Path="Unity.CollabProxy.Editor.csproj" />
   <Project Path="Unity.PlasticSCM.Editor.Entities.csproj" />
+  <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="EMeiJinDing.Tests.PlayMode.csproj" />
   <Project Path="Assembly-CSharp-Editor.csproj" />
   <Project Path="Unity.Splines.Player.csproj" />
   <Project Path="Unity.AI.Navigation.Player.csproj" />
+  <Project Path="EMeiJinDing.Runtime.Player.csproj" />
   <Project Path="Assembly-CSharp.Player.csproj" />
+  <Project Path="EMeiJinDing.Tests.PlayMode.Player.csproj" />
 </Solution>

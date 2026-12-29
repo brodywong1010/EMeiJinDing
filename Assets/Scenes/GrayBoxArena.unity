@@ -727,6 +727,7 @@ GameObject:
   - component: {fileID: 1303547711}
   - component: {fileID: 1303547710}
   - component: {fileID: 1303547715}
+  - component: {fileID: 1303547716}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -863,13 +864,30 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 760c8ef5999db8b47935cab6af784afc, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::EMeiJinDing.Player.PlayerMotor
+  m_EditorClassIdentifier: EMeiJinDing.Runtime::EMeiJinDing.Player.PlayerMotor
   groundMask:
     serializedVersion: 2
     m_Bits: 8
   worldCamera: {fileID: 1761362367}
   maxRayDistance: 200
   navMeshSampleRadius: 1
+--- !u!114 &1303547716
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1303547709}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 148732e0f1a5d4b419742564487115d5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: EMeiJinDing.Runtime::EMeiJinDing.Player.PlayerDash
+  dashDistance: 5
+  dashDuration: 0.2
+  dashCooldown: 1
+  worldCamera: {fileID: 1761362367}
+  navMeshSampleRadius: 2
 --- !u!1 &1387865834
 GameObject:
   m_ObjectHideFlags: 0
@@ -1370,7 +1388,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 4990bfbe34409227d9c78516f4a88af4, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::EMeiJinDing.Player.IsometricCameraFollow
+  m_EditorClassIdentifier: EMeiJinDing.Runtime::EMeiJinDing.Player.IsometricCameraFollow
   target: {fileID: 1303547714}
   offset: {x: 0, y: 10, z: -10}
   followSpeed: 5
